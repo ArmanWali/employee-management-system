@@ -6,7 +6,7 @@ package com.ems;
  */
 public class Employee {
     private static final double HIGH_SALARY_THRESHOLD = 100_000.0;
-    private static final double LOW_BONUS_RATE = 0.10;
+    private static final double LOW_BONUS_RATE = 0.05; // Intentional error for CI failure test
     private static final double HIGH_BONUS_RATE = 0.15;
 
     private String name;
